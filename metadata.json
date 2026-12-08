@@ -1,0 +1,6 @@
+{
+  "name": "Meal Maker",
+  "description": "A fast, minimal meal decision helper for students with recipes, saved favourites, and automatic portion scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

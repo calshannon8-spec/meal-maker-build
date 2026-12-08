@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Single-hue herb green scale in OKLCH (H = 158.5°) */
+  --color-accent: oklch(0.427 0.081 158.5);
+  --color-accent-hover: oklch(0.358 0.068 158.5);
+  --color-accent-soft: oklch(0.972 0.009 158.5);
+  --color-accent-muted: oklch(0.68 0.032 158.5);
+
+  /* Layered elevation shadows (emil-surfaces) */
+  --shadow-raised: 0 0 0 1px rgb(0 0 0 / 0.06), 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 10px -4px rgb(0 0 0 / 0.04);
+  --shadow-raised-hover: 0 0 0 1px rgb(0 0 0 / 0.1), 0 2px 4px rgb(0 0 0 / 0.05), 0 6px 14px -4px rgb(0 0 0 / 0.06);
+  --shadow-control: 0 0 0 1px rgb(0 0 0 / 0.08), 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-control-hover: 0 0 0 1px rgb(0 0 0 / 0.14), 0 1px 3px rgb(0 0 0 / 0.06);
+  --shadow-selected: 0 0 0 1.5px oklch(0.427 0.081 158.5), 0 1px 3px oklch(0.427 0.081 158.5 / 0.08);
+  --shadow-toast: 0 0 0 1px rgb(0 0 0 / 0.08), 0 8px 24px -6px rgb(0 0 0 / 0.16), 0 2px 6px rgb(0 0 0 / 0.06);
+
+  /* Fixed z-index scale (emil-ui-polish) */
+  --z-header: 30;
+  --z-toast: 40;
+  --z-tour: 45;
+  --z-splash: 50;
+
+  /* Custom easing curves (emil-animations) */
+  --ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-out-quart: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  --border-hairline: 1px;
+  --hairline-color: rgb(0 0 0 / 0.08);
+}
+
+@media only screen and (min-device-pixel-ratio: 2),
+  only screen and (min-resolution: 192dpi) {
+  :root {
+    --border-hairline: 0.5px;
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: oklch(1 0 0);
+    color: oklch(0.21 0.006 285.9);
+    font-synthesis: none;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  [id] {
+    scroll-margin-top: 72px;
+  }
+
+  button, a, input, textarea {
+    touch-action: manipulation;
+  }
+
+  /* Neutral focus outline — single crisp edge, never brand-colored (emil-ui-polish) */
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid oklch(0.21 0.006 285.9);
+    outline-offset: 2px;
+  }
+
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    border-color: oklch(0.21 0.006 285.9);
+    box-shadow: 0 0 0 3px rgb(24 24 27 / 0.1);
+  }
+}
+
+.border-b-hairline {
+  border-bottom: var(--border-hairline) solid var(--hairline-color);
+}
+
+.border-t-hairline {
+  border-top: var(--border-hairline) solid var(--hairline-color);
+}
+
+.divide-hairline > :not(:first-child) {
+  border-top: var(--border-hairline) solid rgb(0 0 0 / 0.06);
+}
+
+/* Rising steam animation for Simmer Bowl loader */
+@keyframes simmer-steam {
+  0% {
+    opacity: 0;
+    transform: translateY(3.2px);
+  }
+  22% {
+    opacity: 1;
+  }
+  68% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-5.5px);
+  }
+}
+
+.simmer-steam {
+  animation: simmer-steam 1.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  will-change: transform, opacity;
+}
+
+.simmer-steam-1 {
+  animation-delay: -0.2s;
+}
+
+.simmer-steam-2 {
+  animation-delay: -0.65s;
+}
+
+.simmer-steam-3 {
+  animation-delay: -1.1s;
+}
+
+/* GPU-composited shimmer for skeletons & image placeholders */
+@keyframes skeleton-sweep {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+  background-color: oklch(0.967 0.002 286);
+}
+
+.skeleton-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgb(255 255 255 / 0.68) 50%,
+    transparent 100%
+  );
+  transform: translate3d(-100%, 0, 0);
+  animation: skeleton-sweep 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .simmer-steam {
+    animation: none;
+    will-change: auto;
+  }
+
+  .skeleton-shimmer::after {
+    animation: none;
+    display: none;
+  }
+
+  *, *::before, *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}

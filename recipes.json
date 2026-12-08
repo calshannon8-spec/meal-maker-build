@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "soy_beef_rice",
+    "name": "Soy-garlic beef rice bowl",
+    "estimated_time_minutes": 20,
+    "diet": {
+      "category": "meat",
+      "contains": [
+        "beef",
+        "soy",
+        "gluten",
+        "sesame"
+      ],
+      "suitable_for": [
+        "omnivore"
+      ],
+      "label": "Beef",
+      "conditional_note": null
+    },
+    "flavour_tags": [
+      "beef",
+      "savoury",
+      "soy",
+      "garlic"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Assumes cooked rice is already prepared (e.g., leftover rice or a microwave rice pouch)."
+    ],
+    "image": "/src/assets/images/soy_beef_rice_1796671165326.jpg",
+    "ingredients": [
+      {
+        "name": "Lean ground beef",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Cooked white rice",
+        "amount": 2,
+        "unit": "cups",
+        "note": "pre-cooked and warmed"
+      },
+      {
+        "name": "Neutral cooking oil",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Garlic cloves, minced",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "Soy sauce",
+        "amount": 2.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Brown sugar or honey",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Spring onions, thinly sliced",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "Sesame seeds",
+        "amount": 1,
+        "unit": "tsp",
+        "note": "optional garnish"
+      }
+    ],
+    "steps": [
+      "Whisk the soy sauce, brown sugar (or honey), sesame oil, and 1 tbsp water in a small cup.",
+      "Heat the cooking oil in a frying pan over medium-high heat. Add the ground beef and cook for 6–8 minutes, breaking it up with a spoon until browned and cooked through.",
+      "Lower the heat to medium, add the minced garlic, and stir for 30 seconds until fragrant.",
+      "Pour in the soy mixture and simmer for 2–3 minutes until the sauce coats the beef.",
+      "Warm the pre-cooked rice, divide into bowls, spoon the soy-garlic beef over top, and finish with sliced spring onions and sesame seeds."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 520,
+      "protein_g": 31,
+      "carbs_g": 56,
+      "fat_g": 18
+    }
+  },
+  {
+    "id": "chicken_burrito_bowl",
+    "name": "Chipotle-style chicken burrito bowl",
+    "estimated_time_minutes": 25,
+    "diet": {
+      "category": "meat",
+      "contains": [
+        "chicken"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat"
+      ],
+      "label": "Chicken",
+      "conditional_note": null
+    },
+    "flavour_tags": [
+      "chicken",
+      "savoury",
+      "smoky",
+      "spicy"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Assumes cooked rice is already prepared and black beans and sweetcorn are canned or pre-cooked."
+    ],
+    "image": "/src/assets/images/chicken_burrito_bowl_1796671165197.jpg",
+    "ingredients": [
+      {
+        "name": "Boneless chicken breast or thigh, diced",
+        "amount": 280,
+        "unit": "g"
+      },
+      {
+        "name": "Cooked rice",
+        "amount": 2,
+        "unit": "cups",
+        "note": "pre-cooked"
+      },
+      {
+        "name": "Canned black beans, drained and rinsed",
+        "amount": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Canned or frozen sweetcorn",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Olive or vegetable oil",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Smoked paprika",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground cumin",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Chilli powder or chipotle flakes",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Tomato salsa",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lime, cut into wedges",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "Salt",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Toss the diced chicken with smoked paprika, cumin, chilli powder, and a pinch of salt.",
+      "Heat the oil in a large skillet over medium-high heat. Cook the chicken for 7–9 minutes, stirring occasionally, until browned and cooked all the way through.",
+      "Push the chicken to one side of the pan, add the drained black beans and sweetcorn, and warm through for 2–3 minutes.",
+      "Warm the pre-cooked rice and divide it between bowls.",
+      "Top with the spiced chicken, beans, corn, and spoonfuls of salsa, and serve hot with fresh lime wedges."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 540,
+      "protein_g": 40,
+      "carbs_g": 62,
+      "fat_g": 13
+    }
+  },
+  {
+    "id": "turkey_quesadilla",
+    "name": "Turkey taco quesadilla",
+    "estimated_time_minutes": 20,
+    "diet": {
+      "category": "meat",
+      "contains": [
+        "turkey",
+        "dairy",
+        "gluten"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat"
+      ],
+      "label": "Turkey",
+      "conditional_note": null
+    },
+    "flavour_tags": [
+      "turkey",
+      "taco spices",
+      "lime",
+      "cheesy"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Uses ready-made flour tortillas and pre-mixed taco seasoning."
+    ],
+    "image": "/src/assets/images/turkey_quesadilla.jpg",
+    "ingredients": [
+      {
+        "name": "Ground turkey",
+        "amount": 225,
+        "unit": "g"
+      },
+      {
+        "name": "Large flour tortillas",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "Grated cheddar or Monterey Jack cheese",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Taco seasoning",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Neutral cooking oil",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lime juice",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Water",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Heat half the oil in a frying pan over medium-high heat. Add the ground turkey and cook for 6–7 minutes until no longer pink.",
+      "Stir in the taco seasoning, water, and lime juice. Simmer for 2 minutes until coated, then transfer the turkey to a plate and wipe the pan clean.",
+      "Place a tortilla in the pan over medium heat. Scatter half the cheese over one half of the tortilla, add half the turkey, and fold the tortilla over.",
+      "Cook for 2–3 minutes per side, using a tiny brush of oil if needed, until golden and crisp and the cheese has melted. Repeat for the second tortilla.",
+      "Slice into wedges and serve hot."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 495,
+      "protein_g": 36,
+      "carbs_g": 32,
+      "fat_g": 24
+    }
+  },
+  {
+    "id": "egg_fried_rice",
+    "name": "Egg fried rice",
+    "estimated_time_minutes": 15,
+    "diet": {
+      "category": "vegetarian",
+      "contains": [
+        "egg",
+        "soy",
+        "gluten",
+        "sesame"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian"
+      ],
+      "label": "Vegetarian",
+      "conditional_note": "Contains eggs. Use certified vegetarian soy sauce if required."
+    },
+    "flavour_tags": [
+      "vegetarian",
+      "egg",
+      "savoury",
+      "soy"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Assumes chilled pre-cooked rice (day-old rice or a cooled microwave pouch) and frozen peas."
+    ],
+    "image": "/src/assets/images/egg_fried_rice_1796671167248.jpg",
+    "ingredients": [
+      {
+        "name": "Chilled cooked rice",
+        "amount": 2,
+        "unit": "cups",
+        "note": "pre-cooked"
+      },
+      {
+        "name": "Large eggs, beaten",
+        "amount": 3,
+        "unit": ""
+      },
+      {
+        "name": "Frozen peas",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Neutral cooking oil",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Spring onions, sliced",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "Black pepper",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Heat 1/2 tbsp oil in a wide frying pan or wok over medium heat. Pour in the beaten eggs, scramble softly into ribbons for 1–2 minutes, then slide onto a plate.",
+      "Add the remaining oil to the pan over high heat. Tip in the chilled rice and frozen peas, pressing down to break up any clumps, and stir-fry for 4–5 minutes until piping hot.",
+      "Drizzle the soy sauce and sesame oil around the edges of the pan and toss quickly so the rice turns evenly golden.",
+      "Return the scrambled egg to the pan along with the sliced spring onions and a crack of black pepper. Toss for 30 seconds and serve hot."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 410,
+      "protein_g": 16,
+      "carbs_g": 54,
+      "fat_g": 14
+    }
+  },
+  {
+    "id": "lemon_dill_salmon",
+    "name": "Lemon-dill salmon with crispy potatoes",
+    "estimated_time_minutes": 35,
+    "diet": {
+      "category": "fish",
+      "contains": [
+        "fish"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian"
+      ],
+      "label": "Fish / Pescatarian",
+      "conditional_note": null
+    },
+    "flavour_tags": [
+      "fish",
+      "lemon",
+      "herbs"
+    ],
+    "equipment": [
+      "oven"
+    ],
+    "equipment_label": "Oven",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [],
+    "image": "/src/assets/images/lemon_dill_salmon.jpg",
+    "ingredients": [
+      {
+        "name": "Salmon fillets",
+        "amount": 2,
+        "unit": "",
+        "note": "about 140 g each"
+      },
+      {
+        "name": "Baby potatoes, halved",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Olive oil",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lemon",
+        "amount": 1,
+        "unit": "",
+        "note": "half sliced, half juiced"
+      },
+      {
+        "name": "Fresh dill, chopped (or 1 tsp dried dill)",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Garlic powder",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt and black pepper",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 210°C (410°F) and line a baking tray with parchment paper.",
+      "Toss the halved baby potatoes with 1.5 tbsp olive oil, garlic powder, salt, and pepper. Spread cut-side down on the tray and roast for 18 minutes.",
+      "Remove the tray, push the potatoes to the edges, and lay the salmon fillets in the centre. Rub with the remaining oil, lemon juice, chopped dill, salt, and pepper, and top with lemon slices.",
+      "Return to the oven for 12–14 minutes until the salmon flakes easily with a fork and the potatoes are crisp and golden.",
+      "Serve straight from the tray while hot."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 510,
+      "protein_g": 34,
+      "carbs_g": 36,
+      "fat_g": 25
+    }
+  },
+  {
+    "id": "tomato_chickpea_pasta",
+    "name": "Tomato chickpea pasta",
+    "estimated_time_minutes": 25,
+    "diet": {
+      "category": "vegetarian",
+      "contains": [
+        "gluten",
+        "dairy"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian"
+      ],
+      "label": "Vegetarian (with vegetarian parmesan)",
+      "conditional_note": "Vegetarian only when made with vegetarian-rennet parmesan (traditional parmesan uses animal rennet)."
+    },
+    "flavour_tags": [
+      "vegetarian with vegetarian parmesan",
+      "tomato",
+      "savoury"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Uses canned chickpeas and canned crushed tomatoes."
+    ],
+    "image": "/src/assets/images/tomato_chickpea_pasta.jpg",
+    "ingredients": [
+      {
+        "name": "Dried short pasta (penne or rigatoni)",
+        "amount": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Canned chickpeas, drained and rinsed",
+        "amount": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Canned crushed tomatoes",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Olive oil",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Garlic cloves, minced",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "Dried oregano or Italian herbs",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Grated vegetarian parmesan-style hard cheese",
+        "amount": 30,
+        "unit": "g",
+        "note": "use vegetarian-rennet variety"
+      },
+      {
+        "name": "Salt and black pepper",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Bring a pot of salted water to a boil and cook the pasta according to packet timing until al dente. Reserve 1/4 cup of pasta water before draining.",
+      "Meanwhile, warm the olive oil in a saucepan over medium heat. Stir in the minced garlic and dried herbs for 30 seconds.",
+      "Add the crushed tomatoes and drained chickpeas, season with salt and pepper, and simmer gently for 10 minutes until slightly thickened.",
+      "Toss the drained pasta into the tomato chickpea sauce with a splash of reserved pasta water.",
+      "Serve hot topped with grated vegetarian parmesan-style cheese."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 530,
+      "protein_g": 22,
+      "carbs_g": 82,
+      "fat_g": 12
+    }
+  },
+  {
+    "id": "chickpea_feta_wrap",
+    "name": "Crispy chickpea and feta wrap",
+    "estimated_time_minutes": 20,
+    "diet": {
+      "category": "vegetarian",
+      "contains": [
+        "gluten",
+        "dairy"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian"
+      ],
+      "label": "Vegetarian (with vegetarian feta)",
+      "conditional_note": "Vegetarian only when made with vegetarian-rennet feta cheese."
+    },
+    "flavour_tags": [
+      "vegetarian with vegetarian feta",
+      "lemon",
+      "herbs",
+      "tangy"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve warm",
+    "base_servings": 2,
+    "prepared_ingredient_assumptions": [
+      "Uses canned chickpeas and store-bought wraps or flatbreads."
+    ],
+    "image": "/src/assets/images/chickpea_feta_wrap.jpg",
+    "ingredients": [
+      {
+        "name": "Canned chickpeas, drained and patted dry",
+        "amount": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Large flour tortillas or flatbread wraps",
+        "amount": 2,
+        "unit": ""
+      },
+      {
+        "name": "Vegetarian feta cheese, crumbled",
+        "amount": 60,
+        "unit": "g",
+        "note": "use vegetarian-rennet feta"
+      },
+      {
+        "name": "Olive oil",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lemon juice",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Dried oregano or mixed herbs",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Baby spinach or shredded lettuce",
+        "amount": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Cucumber, diced",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Salt and black pepper",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a frying pan over medium-high heat. Add the patted-dry chickpeas, dried herbs, salt, and pepper.",
+      "Pan-fry for 8–10 minutes, shaking the pan often, until the chickpeas are golden and crisp on the outside.",
+      "Take off the heat and toss the warm chickpeas with the lemon juice.",
+      "Lay the wraps flat, add the greens, diced cucumber, warm crispy chickpeas, and crumbled vegetarian feta.",
+      "Roll tightly, slice in half, and eat while the chickpeas are still warm and crisp."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 445,
+      "protein_g": 18,
+      "carbs_g": 54,
+      "fat_g": 17
+    }
+  },
+  {
+    "id": "greek_yogurt_bowl",
+    "name": "Greek yogurt with berries, oats and peanut butter",
+    "estimated_time_minutes": 5,
+    "diet": {
+      "category": "vegetarian",
+      "contains": [
+        "dairy",
+        "peanuts",
+        "oats"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian"
+      ],
+      "label": "Vegetarian",
+      "conditional_note": null
+    },
+    "flavour_tags": [
+      "vegetarian",
+      "sweet",
+      "berry",
+      "nutty"
+    ],
+    "equipment": [
+      "no_cook"
+    ],
+    "equipment_label": "No cook",
+    "serving_temperature": "cold",
+    "serving_temperature_label": "Serve cold",
+    "base_servings": 1,
+    "prepared_ingredient_assumptions": [
+      "Uses ready-to-eat rolled oats and pre-washed fresh or thawed frozen berries."
+    ],
+    "image": "/src/assets/images/greek_yogurt_bowl_1796671168464.jpg",
+    "ingredients": [
+      {
+        "name": "Plain Greek yogurt",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Mixed berries (blueberries or sliced strawberries)",
+        "amount": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "Rolled oats",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Smooth peanut butter",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Honey or maple syrup",
+        "amount": 1,
+        "unit": "tsp",
+        "note": "optional"
+      }
+    ],
+    "steps": [
+      "Spoon the cold Greek yogurt into a bowl.",
+      "Scatter the berries and rolled oats over the yogurt.",
+      "Drizzle the peanut butter (and honey or maple syrup, if using) across the top and serve immediately."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 385,
+      "protein_g": 24,
+      "carbs_g": 38,
+      "fat_g": 15
+    }
+  },
+  {
+    "id": "microwave_bean_quesadilla",
+    "name": "Microwave bean-and-cheese quesadilla",
+    "estimated_time_minutes": 5,
+    "diet": {
+      "category": "vegetarian",
+      "contains": [
+        "dairy",
+        "gluten"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian"
+      ],
+      "label": "Vegetarian (with vegetarian cheese)",
+      "conditional_note": "Vegetarian when made with vegetarian-rennet cheese."
+    },
+    "flavour_tags": [
+      "vegetarian with vegetarian cheese",
+      "savoury"
+    ],
+    "equipment": [
+      "microwave"
+    ],
+    "equipment_label": "Microwave",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 1,
+    "prepared_ingredient_assumptions": [
+      "Uses canned black beans, pre-shredded vegetarian cheese, and a store-bought flour tortilla."
+    ],
+    "image": "/src/assets/images/microwave_bean_quesadilla_1796671166636.jpg",
+    "ingredients": [
+      {
+        "name": "Large flour tortilla",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "Canned black beans, drained and rinsed",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Grated vegetarian cheddar or mozzarella",
+        "amount": 50,
+        "unit": "g",
+        "note": "use vegetarian-rennet cheese"
+      },
+      {
+        "name": "Ground cumin or mild paprika",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Tomato salsa",
+        "amount": 2,
+        "unit": "tbsp",
+        "note": "for serving"
+      }
+    ],
+    "steps": [
+      "Lay the tortilla flat on a microwave-safe plate. Mash the drained black beans slightly with a fork and mix with the cumin or paprika.",
+      "Spread the seasoned beans over one half of the tortilla and sprinkle the grated vegetarian cheese evenly on top.",
+      "Fold the empty half of the tortilla over the filling and press down gently.",
+      "Microwave on high for 60–90 seconds until the cheese is fully melted and the beans are hot.",
+      "Let stand for 30 seconds, cut in half, and serve hot with salsa."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 430,
+      "protein_g": 21,
+      "carbs_g": 48,
+      "fat_g": 17
+    }
+  },
+  {
+    "id": "hummus_crunch_wrap",
+    "name": "Hummus and crunchy veg wrap",
+    "estimated_time_minutes": 5,
+    "diet": {
+      "category": "vegan",
+      "contains": [
+        "gluten",
+        "sesame"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian",
+        "vegan"
+      ],
+      "label": "Vegan (with vegan wrap and hummus)",
+      "conditional_note": "Vegan when made with a dairy-free/vegan wrap and plain vegan hummus."
+    },
+    "flavour_tags": [
+      "vegan with vegan wrap and hummus",
+      "tangy",
+      "crunchy"
+    ],
+    "equipment": [
+      "no_cook"
+    ],
+    "equipment_label": "No cook",
+    "serving_temperature": "cold",
+    "serving_temperature_label": "Serve cold",
+    "base_servings": 1,
+    "prepared_ingredient_assumptions": [
+      "Uses a store-bought vegan wrap and ready-made hummus."
+    ],
+    "image": "/src/assets/images/hummus_crunch_wrap.jpg",
+    "ingredients": [
+      {
+        "name": "Large vegan flour or wholemeal wrap",
+        "amount": 1,
+        "unit": "",
+        "note": "check label for vegan ingredients"
+      },
+      {
+        "name": "Plain vegan hummus",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cucumber, cut into thin sticks",
+        "amount": 0.33,
+        "unit": "cup"
+      },
+      {
+        "name": "Carrot, grated or cut into matchsticks",
+        "amount": 0.33,
+        "unit": "cup"
+      },
+      {
+        "name": "Bell pepper, thinly sliced",
+        "amount": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "Handful of spinach or mixed leaves",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Lemon juice or vinegar splash",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt and black pepper",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Lay the vegan wrap on a plate and spread the hummus evenly across the centre.",
+      "Layer the spinach leaves, cucumber sticks, carrot, and sliced bell pepper over the hummus.",
+      "Add a squeeze of lemon juice and a pinch of salt and pepper.",
+      "Fold in the sides, roll up tightly, slice diagonally, and serve cold."
+    ],
+    "estimated_nutrition_per_serving": null
+  },
+  {
+    "id": "peanut_soy_noodles",
+    "name": "Peanut-soy noodles",
+    "estimated_time_minutes": 10,
+    "diet": {
+      "category": "vegan",
+      "contains": [
+        "gluten",
+        "soy",
+        "peanuts",
+        "sesame"
+      ],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian",
+        "vegan"
+      ],
+      "label": "Vegan (with egg-free noodles and vegan sauces)",
+      "conditional_note": "Vegan when made with egg-free noodles and vegan-labelled soy and chilli sauces."
+    },
+    "flavour_tags": [
+      "vegan with egg-free noodles and vegan sauces",
+      "nutty",
+      "soy"
+    ],
+    "equipment": [
+      "stovetop"
+    ],
+    "equipment_label": "Stovetop",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 1,
+    "prepared_ingredient_assumptions": [
+      "Uses quick-cooking dried egg-free wheat or rice noodles (3–4 minute boil)."
+    ],
+    "image": "/src/assets/images/peanut_soy_noodles_1796671169406.jpg",
+    "ingredients": [
+      {
+        "name": "Quick-cooking egg-free noodles",
+        "amount": 85,
+        "unit": "g",
+        "note": "check label for egg-free"
+      },
+      {
+        "name": "Smooth peanut butter",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Vegan soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Rice vinegar or lime juice",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Warm noodle cooking water",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Garlic powder",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Spring onion, sliced",
+        "amount": 1,
+        "unit": ""
+      },
+      {
+        "name": "Carrot, shredded",
+        "amount": 2,
+        "unit": "tbsp",
+        "note": "optional"
+      },
+      {
+        "name": "Crushed roasted peanuts",
+        "amount": 1,
+        "unit": "tbsp",
+        "note": "optional garnish"
+      }
+    ],
+    "steps": [
+      "Boil a pot of water and cook the egg-free noodles for 3–4 minutes according to the packet.",
+      "While they boil, whisk the peanut butter, soy sauce, rice vinegar (or lime juice), and garlic powder in a serving bowl.",
+      "Scoop 2 tbsp of hot cooking water from the pot and stir it into the peanut mixture until smooth and glossy.",
+      "Drain the noodles and toss them straight into the bowl with the sauce until evenly coated.",
+      "Top with sliced spring onion, shredded carrot, and crushed peanuts, and serve hot."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 470,
+      "protein_g": 17,
+      "carbs_g": 61,
+      "fat_g": 18
+    }
+  },
+  {
+    "id": "salsa_bean_rice_bowl",
+    "name": "Salsa bean and rice bowl",
+    "estimated_time_minutes": 8,
+    "diet": {
+      "category": "vegan",
+      "contains": [],
+      "suitable_for": [
+        "omnivore",
+        "no_red_meat",
+        "pescatarian",
+        "vegetarian",
+        "vegan"
+      ],
+      "label": "Vegan (with plain ingredients)",
+      "conditional_note": "Vegan when made with plain cooked rice, plain canned beans, and dairy-free tomato salsa."
+    },
+    "flavour_tags": [
+      "vegan with plain ingredients",
+      "savoury",
+      "tex-mex"
+    ],
+    "equipment": [
+      "microwave"
+    ],
+    "equipment_label": "Microwave",
+    "serving_temperature": "hot",
+    "serving_temperature_label": "Serve hot",
+    "base_servings": 1,
+    "prepared_ingredient_assumptions": [
+      "Assumes a ready-cooked microwaveable rice pouch, canned black beans, and jarred salsa."
+    ],
+    "image": "/src/assets/images/salsa_bean_rice_bowl.jpg",
+    "ingredients": [
+      {
+        "name": "Pre-cooked plain microwaveable rice",
+        "amount": 1,
+        "unit": "cup",
+        "note": "ready-cooked pouch or leftover rice"
+      },
+      {
+        "name": "Canned black or kidney beans, drained and rinsed",
+        "amount": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "Plain tomato salsa",
+        "amount": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Ground cumin",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Lime juice",
+        "amount": 1,
+        "unit": "tsp",
+        "note": "optional"
+      },
+      {
+        "name": "Salt",
+        "amount": null,
+        "unit": "to taste"
+      }
+    ],
+    "steps": [
+      "Combine the pre-cooked rice, drained beans, cumin, and a pinch of salt in a microwave-safe bowl.",
+      "Cover loosely with a microwave-safe plate or paper towel and microwave on high for 2–3 minutes, stirring halfway, until piping hot.",
+      "Spoon the tomato salsa over the hot rice and beans, add a squeeze of lime juice if you have it, and serve immediately."
+    ],
+    "estimated_nutrition_per_serving": {
+      "calories_kcal": 395,
+      "protein_g": 14,
+      "carbs_g": 78,
+      "fat_g": 2
+    }
+  }
+]
